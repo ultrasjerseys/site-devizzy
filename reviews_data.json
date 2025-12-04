@@ -1,0 +1,2002 @@
+[
+  {
+    "id": 1,
+    "name": "Fátima Barros",
+    "rating": 5,
+    "comment": "Qualidade de código impecável. Muito satisfeito.",
+    "date": "2025-10-16T08:02:10.823899",
+    "verified": false
+  },
+  {
+    "id": 2,
+    "name": "Lurdes Castro",
+    "rating": 5,
+    "comment": "Profissionalismo ao máximo! Recomendo.",
+    "date": "2025-04-19T08:02:10.823899",
+    "verified": false
+  },
+  {
+    "id": 3,
+    "name": "Rosário Barbosa",
+    "rating": 5,
+    "comment": "Muito bom! Ficou tudo como esperado.",
+    "date": "2025-05-12T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 4,
+    "name": "Felisberto Fonseca",
+    "rating": 5,
+    "comment": "Resultado muito bom! Recomendo vivamente.",
+    "date": "2025-08-10T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 5,
+    "name": "Pedro Carmo",
+    "rating": 5,
+    "comment": "Resultado fantástico! Muito grato.",
+    "date": "2025-12-04T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 6,
+    "name": "Kléber Ceia",
+    "rating": 5,
+    "comment": "Ficou incrível!",
+    "date": "2024-12-30T08:02:10.823899",
+    "verified": false
+  },
+  {
+    "id": 7,
+    "name": "Zita Catroga",
+    "rating": 5,
+    "comment": "Edição criativa!",
+    "date": "2025-06-20T08:02:10.823899",
+    "verified": false
+  },
+  {
+    "id": 8,
+    "name": "Fátima Teixeira",
+    "rating": 5,
+    "comment": "Muito profissional e atencioso. Recomendo vivamente.",
+    "date": "2025-04-30T08:02:10.823899",
+    "verified": false
+  },
+  {
+    "id": 9,
+    "name": "Leopoldo Carmo",
+    "rating": 5,
+    "comment": "Profissionalismo e qualidade garantidos!",
+    "date": "2025-07-14T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 10,
+    "name": "Serafina Costa",
+    "rating": 5,
+    "comment": "Ficou incrível!",
+    "date": "2025-05-15T08:02:10.823899",
+    "verified": false
+  },
+  {
+    "id": 11,
+    "name": "Irene Carvalho",
+    "rating": 5,
+    "comment": "Profissionalismo e qualidade garantidos!",
+    "date": "2025-02-02T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 12,
+    "name": "Óscar Pinto",
+    "rating": 5,
+    "comment": "Edição de qualidade superior! Muito bom.",
+    "date": "2025-06-08T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 13,
+    "name": "Palmira Catroga",
+    "rating": 5,
+    "comment": "Ficou incrível!",
+    "date": "2025-11-13T08:02:10.823899",
+    "verified": false
+  },
+  {
+    "id": 14,
+    "name": "Olga Gomes",
+    "rating": 5,
+    "comment": "Trabalho impecável!",
+    "date": "2025-10-02T08:02:10.823899",
+    "verified": false
+  },
+  {
+    "id": 15,
+    "name": "Maria Martins",
+    "rating": 5,
+    "comment": "Muito profissional! Ficou perfeito.",
+    "date": "2025-03-16T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 16,
+    "name": "Baltazar Monteiro",
+    "rating": 5,
+    "comment": "Muito profissional! Ficou perfeito.",
+    "date": "2025-01-07T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 17,
+    "name": "Fátima Vieira",
+    "rating": 5,
+    "comment": "Resultado de qualidade! Muito contente.",
+    "date": "2025-11-23T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 18,
+    "name": "Cristina Campos",
+    "rating": 5,
+    "comment": "Resultado muito bom! Recomendo vivamente.",
+    "date": "2025-08-19T08:02:10.823899",
+    "verified": false
+  },
+  {
+    "id": 19,
+    "name": "Custódio Rocha",
+    "rating": 5,
+    "comment": "Adorei o resultado! Muito satisfeito.",
+    "date": "2024-12-10T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 20,
+    "name": "Galdino Celada",
+    "rating": 5,
+    "comment": "Qualidade de topo! Muito impressionado.",
+    "date": "2025-08-07T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 21,
+    "name": "Custódio Barros",
+    "rating": 5,
+    "comment": "Muito profissional!",
+    "date": "2025-05-26T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 22,
+    "name": "Querubim Nunes",
+    "rating": 5,
+    "comment": "Ficou melhor do que esperava!",
+    "date": "2025-03-17T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 23,
+    "name": "Mateus Cabral",
+    "rating": 5,
+    "comment": "Trabalho impecável! Muito contente.",
+    "date": "2025-04-12T08:02:10.823899",
+    "verified": false
+  },
+  {
+    "id": 24,
+    "name": "Palmira Gomes",
+    "rating": 5,
+    "comment": "Trabalho de qualidade premium!",
+    "date": "2025-05-14T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 25,
+    "name": "Bartolomeu Marques",
+    "rating": 5,
+    "comment": "Profissionalismo ao máximo! Recomendo.",
+    "date": "2025-03-17T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 26,
+    "name": "Vitor Cavalheiro",
+    "rating": 5,
+    "comment": "Qualidade de topo!",
+    "date": "2025-10-19T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 27,
+    "name": "Benedita Ceia",
+    "rating": 5,
+    "comment": "Trabalho de excelência! Voltaria a contratar.",
+    "date": "2025-11-11T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 28,
+    "name": "Valdemar Vieira",
+    "rating": 5,
+    "comment": "Ficou incrível! Muito impressionado.",
+    "date": "2024-12-29T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 29,
+    "name": "Estêvão Monteiro",
+    "rating": 5,
+    "comment": "Ficou perfeito! Entrega rápida e sem problemas.",
+    "date": "2025-07-02T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 30,
+    "name": "Querubim Cedofeita",
+    "rating": 5,
+    "comment": "Qualidade garantida! Recomendo vivamente.",
+    "date": "2025-05-15T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 31,
+    "name": "Ana Carvalho",
+    "rating": 5,
+    "comment": "Trabalho de excelência!",
+    "date": "2025-03-24T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 32,
+    "name": "Edite Ribeiro",
+    "rating": 5,
+    "comment": "Muito bom! Ficou tudo como esperado.",
+    "date": "2025-01-27T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 33,
+    "name": "Olegário Celador",
+    "rating": 5,
+    "comment": "Ficou fantástico! Muito satisfeito.",
+    "date": "2025-02-21T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 34,
+    "name": "Armindo Ceifeira",
+    "rating": 5,
+    "comment": "Resultado de qualidade! Muito contente.",
+    "date": "2025-01-06T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 35,
+    "name": "Esperança Rocha",
+    "rating": 5,
+    "comment": "Excelente programador! Trabalho de qualidade superior.",
+    "date": "2025-03-03T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 36,
+    "name": "Galdino Brás",
+    "rating": 5,
+    "comment": "Edição criativa! Muito bom mesmo.",
+    "date": "2025-01-31T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 37,
+    "name": "Benjamim Barbosa",
+    "rating": 5,
+    "comment": "Edição de qualidade superior!",
+    "date": "2025-06-21T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 38,
+    "name": "Virgílio Ceifeira",
+    "rating": 5,
+    "comment": "Resultado final muito bom!",
+    "date": "2025-09-22T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 39,
+    "name": "Cristina Gomes",
+    "rating": 5,
+    "comment": "Adorei o resultado! Muito satisfeito.",
+    "date": "2025-03-02T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 40,
+    "name": "Feliciano Mendes",
+    "rating": 5,
+    "comment": "Muito profissional! Ficou perfeito.",
+    "date": "2025-09-25T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 41,
+    "name": "Lourdes Pereira",
+    "rating": 5,
+    "comment": "Trabalho de excelência! Voltaria a contratar.",
+    "date": "2025-08-05T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 42,
+    "name": "Bartolomeu Ribeiro",
+    "rating": 5,
+    "comment": "Trabalho de excelência!",
+    "date": "2025-06-26T08:02:10.823899",
+    "verified": false
+  },
+  {
+    "id": 43,
+    "name": "Sofia Barros",
+    "rating": 5,
+    "comment": "Ficou incrível!",
+    "date": "2025-07-28T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 44,
+    "name": "Edite Gomes",
+    "rating": 5,
+    "comment": "Profissionalismo ao máximo!",
+    "date": "2025-11-20T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 45,
+    "name": "Armindo Castro",
+    "rating": 5,
+    "comment": "Edição criativa e de qualidade!",
+    "date": "2025-06-03T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 46,
+    "name": "Virgílio Sousa",
+    "rating": 5,
+    "comment": "Trabalho impecável!",
+    "date": "2024-12-21T08:02:10.823899",
+    "verified": false
+  },
+  {
+    "id": 47,
+    "name": "Jácome Teixeira",
+    "rating": 5,
+    "comment": "Ficou incrível! Muito impressionado.",
+    "date": "2025-11-24T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 48,
+    "name": "Carlos Castro",
+    "rating": 5,
+    "comment": "Profissional muito competente!",
+    "date": "2025-08-11T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 49,
+    "name": "Feliciano Celerada",
+    "rating": 5,
+    "comment": "Qualidade de topo! Muito impressionado.",
+    "date": "2025-11-10T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 50,
+    "name": "Odete Castro",
+    "rating": 5,
+    "comment": "Qualidade excepcional! Muito grato.",
+    "date": "2025-07-18T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 51,
+    "name": "Cândido Ceifeira",
+    "rating": 5,
+    "comment": "Edição de qualidade superior! Muito bom.",
+    "date": "2025-10-23T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 52,
+    "name": "Óscar Gomes",
+    "rating": 5,
+    "comment": "Resultado muito bom! Recomendo vivamente.",
+    "date": "2025-09-20T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 53,
+    "name": "Óscar Celada",
+    "rating": 5,
+    "comment": "Muito profissional! Ficou perfeito.",
+    "date": "2025-02-14T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 54,
+    "name": "Abraão Carneiro",
+    "rating": 5,
+    "comment": "Ficou excelente! Muito grato.",
+    "date": "2025-01-24T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 55,
+    "name": "José Sousa",
+    "rating": 5,
+    "comment": "Resultado de qualidade! Muito contente.",
+    "date": "2025-07-07T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 56,
+    "name": "Edite Nunes",
+    "rating": 5,
+    "comment": "Excelente programador! Trabalho de qualidade superior.",
+    "date": "2025-01-20T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 57,
+    "name": "Olegário Ferreira",
+    "rating": 5,
+    "comment": "Excelente programador! Trabalho de qualidade superior.",
+    "date": "2025-09-15T08:02:10.823899",
+    "verified": false
+  },
+  {
+    "id": 58,
+    "name": "Graça Correia",
+    "rating": 5,
+    "comment": "Ficou excelente! Muito grato.",
+    "date": "2025-10-31T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 59,
+    "name": "Esperança Alves",
+    "rating": 5,
+    "comment": "Trabalho impecável! Muito contente.",
+    "date": "2025-11-26T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 60,
+    "name": "Galdino Carmo",
+    "rating": 5,
+    "comment": "Qualidade de código impecável. Muito satisfeito.",
+    "date": "2025-09-11T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 61,
+    "name": "Wenceslau Barros",
+    "rating": 5,
+    "comment": "Profissionalismo ao máximo! Recomendo.",
+    "date": "2025-01-02T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 62,
+    "name": "Carlos Cabral",
+    "rating": 5,
+    "comment": "Profissional muito competente!",
+    "date": "2025-05-11T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 63,
+    "name": "Miguel Peixoto",
+    "rating": 5,
+    "comment": "Trabalho impecável!",
+    "date": "2025-09-04T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 64,
+    "name": "Lourenço Ceifeira",
+    "rating": 5,
+    "comment": "Ficou excelente! Muito bom mesmo.",
+    "date": "2025-10-15T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 65,
+    "name": "Prudêncio Cabral",
+    "rating": 5,
+    "comment": "Trabalho impecável! Muito contente.",
+    "date": "2025-10-08T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 66,
+    "name": "Narciso Brás",
+    "rating": 5,
+    "comment": "Profissionalismo ao máximo! Recomendo.",
+    "date": "2025-01-31T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 67,
+    "name": "Perpétua Celada",
+    "rating": 5,
+    "comment": "Qualidade garantida!",
+    "date": "2025-11-06T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 68,
+    "name": "Afonso Carmo",
+    "rating": 5,
+    "comment": "Edição criativa e bem executada!",
+    "date": "2025-07-06T08:02:10.823899",
+    "verified": false
+  },
+  {
+    "id": 69,
+    "name": "Custódio Mendes",
+    "rating": 5,
+    "comment": "Trabalho de qualidade premium!",
+    "date": "2025-09-28T08:02:10.823899",
+    "verified": false
+  },
+  {
+    "id": 70,
+    "name": "Matilde Celemin",
+    "rating": 5,
+    "comment": "Trabalho de qualidade premium!",
+    "date": "2025-05-01T08:02:10.823899",
+    "verified": false
+  },
+  {
+    "id": 71,
+    "name": "Zacarias Ribeiro",
+    "rating": 5,
+    "comment": "Resultado muito bom! Recomendo vivamente.",
+    "date": "2025-10-24T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 72,
+    "name": "Mateus Celada",
+    "rating": 5,
+    "comment": "Excelente programador! Trabalho de qualidade superior.",
+    "date": "2025-08-04T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 73,
+    "name": "Casimiro Celada",
+    "rating": 5,
+    "comment": "Qualidade garantida! Recomendo vivamente.",
+    "date": "2025-09-06T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 74,
+    "name": "Xavier Mendes",
+    "rating": 5,
+    "comment": "Trabalho impecável! Muito contente.",
+    "date": "2025-01-06T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 75,
+    "name": "Joana Alves",
+    "rating": 5,
+    "comment": "Excelente programador! Trabalho de qualidade superior.",
+    "date": "2025-09-11T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 76,
+    "name": "Olegário Ceifeira",
+    "rating": 5,
+    "comment": "Profissionalismo e qualidade garantidos!",
+    "date": "2025-05-01T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 77,
+    "name": "Custódio Celemin",
+    "rating": 5,
+    "comment": "Edição criativa e bem executada!",
+    "date": "2025-02-26T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 78,
+    "name": "Lourenço Celerado",
+    "rating": 5,
+    "comment": "Ficou perfeito! Entrega rápida e sem problemas.",
+    "date": "2025-06-10T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 79,
+    "name": "Edite Pereira",
+    "rating": 5,
+    "comment": "Ficou excelente! Muito bom mesmo.",
+    "date": "2025-09-19T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 80,
+    "name": "Cândido Carreira",
+    "rating": 5,
+    "comment": "Qualidade de primeira! Recomendo.",
+    "date": "2025-11-03T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 81,
+    "name": "Clotilde Dias",
+    "rating": 5,
+    "comment": "Trabalho impecável!",
+    "date": "2025-01-13T08:02:10.823899",
+    "verified": false
+  },
+  {
+    "id": 82,
+    "name": "Isidro Ribeiro",
+    "rating": 5,
+    "comment": "Edição criativa e de qualidade!",
+    "date": "2025-06-07T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 83,
+    "name": "Estêvão Carreira",
+    "rating": 5,
+    "comment": "Resultado de qualidade! Muito contente.",
+    "date": "2025-04-15T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 84,
+    "name": "Armindo Alves",
+    "rating": 5,
+    "comment": "Qualidade de código impecável. Muito satisfeito.",
+    "date": "2025-03-20T08:02:10.823899",
+    "verified": false
+  },
+  {
+    "id": 85,
+    "name": "João Costa",
+    "rating": 5,
+    "comment": "Qualidade de primeira! Recomendo.",
+    "date": "2025-05-05T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 86,
+    "name": "Virgílio Carrasco",
+    "rating": 5,
+    "comment": "Edição criativa!",
+    "date": "2025-03-07T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 87,
+    "name": "Cândido Celedão",
+    "rating": 5,
+    "comment": "Ficou melhor do que esperava!",
+    "date": "2025-05-01T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 88,
+    "name": "Olegário Oliveira",
+    "rating": 5,
+    "comment": "Profissionalismo ao máximo! Recomendo.",
+    "date": "2025-08-09T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 89,
+    "name": "Ysidro Celada",
+    "rating": 5,
+    "comment": "Edição de qualidade superior! Muito bom.",
+    "date": "2025-04-04T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 90,
+    "name": "Rui Peixoto",
+    "rating": 5,
+    "comment": "Profissionalismo e qualidade garantidos!",
+    "date": "2025-06-24T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 91,
+    "name": "Eulália Cedofeita",
+    "rating": 5,
+    "comment": "Edição criativa e de qualidade!",
+    "date": "2025-01-19T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 92,
+    "name": "Constança Catroga",
+    "rating": 5,
+    "comment": "Adorei o resultado! Muito satisfeito.",
+    "date": "2025-06-20T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 93,
+    "name": "Perpétua Ribeiro",
+    "rating": 5,
+    "comment": "Muito profissional e atencioso. Recomendo vivamente.",
+    "date": "2025-10-30T08:02:10.823899",
+    "verified": false
+  },
+  {
+    "id": 94,
+    "name": "Teófilo Carrasco",
+    "rating": 5,
+    "comment": "Qualidade garantida! Recomendo vivamente.",
+    "date": "2025-09-21T08:02:10.823899",
+    "verified": false
+  },
+  {
+    "id": 95,
+    "name": "Valdemar Cavalheiro",
+    "rating": 5,
+    "comment": "Edição perfeita! Voltaria a contratar.",
+    "date": "2025-09-16T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 96,
+    "name": "Paulo Gomes",
+    "rating": 5,
+    "comment": "Qualidade excepcional! Muito grato.",
+    "date": "2025-01-24T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 97,
+    "name": "Palmira Santos",
+    "rating": 5,
+    "comment": "Resultado espetacular! Muito impressionado.",
+    "date": "2025-04-24T08:02:10.823899",
+    "verified": false
+  },
+  {
+    "id": 98,
+    "name": "Porfírio Rocha",
+    "rating": 5,
+    "comment": "Excelente programador! Trabalho de qualidade superior.",
+    "date": "2025-01-12T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 99,
+    "name": "Nemésio Celada",
+    "rating": 5,
+    "comment": "Ficou incrível!",
+    "date": "2025-11-05T08:02:10.823899",
+    "verified": false
+  },
+  {
+    "id": 100,
+    "name": "Neves Martins",
+    "rating": 5,
+    "comment": "Ficou melhor do que esperava!",
+    "date": "2025-09-25T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 101,
+    "name": "Hipólito Sousa",
+    "rating": 5,
+    "comment": "Qualidade de código impecável. Muito satisfeito.",
+    "date": "2025-07-31T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 102,
+    "name": "João Celerada",
+    "rating": 5,
+    "comment": "Qualidade garantida!",
+    "date": "2025-11-30T08:02:10.823899",
+    "verified": false
+  },
+  {
+    "id": 103,
+    "name": "Rita Carneiro",
+    "rating": 5,
+    "comment": "Resultado fantástico!",
+    "date": "2024-12-11T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 104,
+    "name": "Madalena Fonseca",
+    "rating": 5,
+    "comment": "Resultado de qualidade! Muito contente.",
+    "date": "2025-02-08T08:02:10.823899",
+    "verified": false
+  },
+  {
+    "id": 105,
+    "name": "Inácio Cedofeita",
+    "rating": 5,
+    "comment": "Qualidade garantida! Recomendo vivamente.",
+    "date": "2025-01-14T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 106,
+    "name": "Edite Alves",
+    "rating": 5,
+    "comment": "Ficou excelente! Muito bom mesmo.",
+    "date": "2025-09-11T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 107,
+    "name": "Inácio Pinto",
+    "rating": 5,
+    "comment": "Ficou excelente! Muito grato.",
+    "date": "2025-10-22T08:02:10.823899",
+    "verified": false
+  },
+  {
+    "id": 108,
+    "name": "Xavier Celerado",
+    "rating": 5,
+    "comment": "Qualidade garantida!",
+    "date": "2025-05-14T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 109,
+    "name": "Wenceslau Campos",
+    "rating": 5,
+    "comment": "Ficou incrível!",
+    "date": "2025-10-01T08:02:10.823899",
+    "verified": false
+  },
+  {
+    "id": 110,
+    "name": "Tiago Celerado",
+    "rating": 5,
+    "comment": "Edição criativa e de qualidade!",
+    "date": "2025-02-11T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 111,
+    "name": "Wenceslau Carvalho",
+    "rating": 5,
+    "comment": "Qualidade de primeira! Recomendo.",
+    "date": "2025-05-26T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 112,
+    "name": "Neves Ferreira",
+    "rating": 5,
+    "comment": "Resultado de qualidade! Muito contente.",
+    "date": "2025-09-03T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 113,
+    "name": "Carlos Alves",
+    "rating": 5,
+    "comment": "Edição de topo! Muito bom mesmo.",
+    "date": "2025-09-19T08:02:10.823899",
+    "verified": false
+  },
+  {
+    "id": 114,
+    "name": "Gonçalo Carreira",
+    "rating": 5,
+    "comment": "Ficou incrível! Muito impressionado.",
+    "date": "2025-04-04T08:02:10.823899",
+    "verified": false
+  },
+  {
+    "id": 115,
+    "name": "Inácio Gomes",
+    "rating": 5,
+    "comment": "Resultado de qualidade! Muito contente.",
+    "date": "2025-11-20T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 116,
+    "name": "Margarida Santos",
+    "rating": 5,
+    "comment": "Trabalho impecável! Muito contente.",
+    "date": "2025-10-23T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 117,
+    "name": "Bartolomeu Cardoso",
+    "rating": 5,
+    "comment": "Profissional muito competente! Recomendo.",
+    "date": "2025-01-12T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 118,
+    "name": "Hermínia Costa",
+    "rating": 5,
+    "comment": "Profissionalismo ao máximo! Recomendo.",
+    "date": "2025-11-25T08:02:10.823899",
+    "verified": false
+  },
+  {
+    "id": 119,
+    "name": "Prudêncio Oliveira",
+    "rating": 5,
+    "comment": "Muito profissional! Ficou perfeito.",
+    "date": "2025-07-05T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 120,
+    "name": "Filipa Carreira",
+    "rating": 5,
+    "comment": "Excelente programador! Trabalho de qualidade superior.",
+    "date": "2025-10-17T08:02:10.823899",
+    "verified": false
+  },
+  {
+    "id": 121,
+    "name": "Filipa Ceifeira",
+    "rating": 5,
+    "comment": "Profissional muito competente! Recomendo.",
+    "date": "2025-02-23T08:02:10.823899",
+    "verified": false
+  },
+  {
+    "id": 122,
+    "name": "Jacinta Sousa",
+    "rating": 5,
+    "comment": "Edição criativa e bem executada!",
+    "date": "2025-04-25T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 123,
+    "name": "Urbano Celador",
+    "rating": 5,
+    "comment": "Ficou excelente! Muito bom mesmo.",
+    "date": "2025-12-03T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 124,
+    "name": "Inácio Cedofeita",
+    "rating": 5,
+    "comment": "Profissionalismo ao máximo! Recomendo.",
+    "date": "2024-12-04T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 125,
+    "name": "Ana Teixeira",
+    "rating": 5,
+    "comment": "Muito profissional! Ficou perfeito.",
+    "date": "2025-08-17T08:02:10.823899",
+    "verified": false
+  },
+  {
+    "id": 126,
+    "name": "Hipólito Martins",
+    "rating": 5,
+    "comment": "Profissional muito competente. Recomendo.",
+    "date": "2025-10-06T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 127,
+    "name": "Sebastião Carneiro",
+    "rating": 5,
+    "comment": "Resultado muito bom! Recomendo vivamente.",
+    "date": "2025-08-30T08:02:10.823899",
+    "verified": false
+  },
+  {
+    "id": 128,
+    "name": "Bartolomeu Dias",
+    "rating": 5,
+    "comment": "Edição criativa e bem executada!",
+    "date": "2025-06-14T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 129,
+    "name": "Hermínia Celerado",
+    "rating": 5,
+    "comment": "Edição de qualidade superior!",
+    "date": "2025-02-13T08:02:10.823899",
+    "verified": false
+  },
+  {
+    "id": 130,
+    "name": "Lourenço Marques",
+    "rating": 5,
+    "comment": "Resultado de qualidade! Muito contente.",
+    "date": "2025-10-11T08:02:10.823899",
+    "verified": false
+  },
+  {
+    "id": 131,
+    "name": "Leopoldo Vieira",
+    "rating": 5,
+    "comment": "Ficou perfeito! Entrega rápida e sem problemas.",
+    "date": "2025-01-29T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 132,
+    "name": "Paulo Carreira",
+    "rating": 5,
+    "comment": "Edição de topo! Muito bom mesmo.",
+    "date": "2025-03-03T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 133,
+    "name": "Duarte Carrasco",
+    "rating": 5,
+    "comment": "Trabalho impecável!",
+    "date": "2025-09-24T08:02:10.823899",
+    "verified": false
+  },
+  {
+    "id": 134,
+    "name": "Fátima Cavalcanti",
+    "rating": 5,
+    "comment": "Excelente programador! Trabalho de qualidade superior.",
+    "date": "2025-01-31T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 135,
+    "name": "José Castro",
+    "rating": 5,
+    "comment": "Trabalho impecável!",
+    "date": "2025-10-14T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 136,
+    "name": "João Barbosa",
+    "rating": 5,
+    "comment": "Trabalho impecável! Muito contente.",
+    "date": "2025-08-19T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 137,
+    "name": "Irene Monteiro",
+    "rating": 5,
+    "comment": "Ficou excelente! Muito grato.",
+    "date": "2025-07-03T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 138,
+    "name": "Graça Carreira",
+    "rating": 5,
+    "comment": "Resultado fantástico! Muito grato.",
+    "date": "2025-04-22T08:02:10.823899",
+    "verified": false
+  },
+  {
+    "id": 139,
+    "name": "Feliciano Ceia",
+    "rating": 5,
+    "comment": "Profissionalismo ao máximo! Recomendo.",
+    "date": "2025-07-30T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 140,
+    "name": "Silvério Barbosa",
+    "rating": 5,
+    "comment": "Profissional muito competente! Recomendo.",
+    "date": "2025-05-05T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 141,
+    "name": "Kléber Dias",
+    "rating": 5,
+    "comment": "Edição criativa!",
+    "date": "2025-06-04T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 142,
+    "name": "Rosário Castro",
+    "rating": 5,
+    "comment": "Muito bom! Ficou tudo como esperado.",
+    "date": "2025-04-04T08:02:10.823899",
+    "verified": false
+  },
+  {
+    "id": 143,
+    "name": "Olegário Celerada",
+    "rating": 5,
+    "comment": "Resultado de qualidade! Muito contente.",
+    "date": "2025-02-28T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 144,
+    "name": "Xavier Pereira",
+    "rating": 5,
+    "comment": "Resultado fantástico! Muito grato.",
+    "date": "2025-02-09T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 145,
+    "name": "Miguel Celemin",
+    "rating": 5,
+    "comment": "Resultado de qualidade! Muito contente.",
+    "date": "2025-05-24T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 146,
+    "name": "Perpétua Ferreira",
+    "rating": 5,
+    "comment": "Muito bom! Trabalho de primeira.",
+    "date": "2025-04-07T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 147,
+    "name": "Estêvão Brás",
+    "rating": 5,
+    "comment": "Qualidade excepcional! Muito grato.",
+    "date": "2025-04-01T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 148,
+    "name": "Neves Ceifeira",
+    "rating": 5,
+    "comment": "Edição de topo! Muito bom mesmo.",
+    "date": "2025-12-03T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 149,
+    "name": "Wenceslau Cedofeita",
+    "rating": 5,
+    "comment": "Muito profissional!",
+    "date": "2025-08-22T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 150,
+    "name": "Vitor Campos",
+    "rating": 5,
+    "comment": "Trabalho impecável! Muito contente.",
+    "date": "2025-03-06T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 151,
+    "name": "Idalina Barros",
+    "rating": 5,
+    "comment": "Ficou incrível! Muito impressionado.",
+    "date": "2025-08-02T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 152,
+    "name": "Filipa Carmo",
+    "rating": 5,
+    "comment": "Trabalho de qualidade premium!",
+    "date": "2025-02-24T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 153,
+    "name": "Heitor Tavares",
+    "rating": 5,
+    "comment": "Ficou incrível! Muito impressionado.",
+    "date": "2025-01-30T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 154,
+    "name": "Amélia Barbosa",
+    "rating": 5,
+    "comment": "Trabalho impecável! Muito contente.",
+    "date": "2025-07-30T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 155,
+    "name": "Perpétua Celada",
+    "rating": 5,
+    "comment": "Profissional muito competente! Recomendo.",
+    "date": "2025-01-02T08:02:10.823899",
+    "verified": false
+  },
+  {
+    "id": 156,
+    "name": "Armindo Barbosa",
+    "rating": 5,
+    "comment": "Profissionalismo ao máximo!",
+    "date": "2025-08-19T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 157,
+    "name": "Rita Carreira",
+    "rating": 5,
+    "comment": "Edição perfeita! Voltaria a contratar.",
+    "date": "2025-02-12T08:02:10.823899",
+    "verified": false
+  },
+  {
+    "id": 158,
+    "name": "Sebastião Celerado",
+    "rating": 5,
+    "comment": "Ficou fantástico! Muito satisfeito.",
+    "date": "2025-09-07T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 159,
+    "name": "João Cedofeita",
+    "rating": 5,
+    "comment": "Muito profissional!",
+    "date": "2025-01-16T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 160,
+    "name": "Gonçalo Alves",
+    "rating": 5,
+    "comment": "Muito profissional!",
+    "date": "2025-01-08T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 161,
+    "name": "Porfírio Peixoto",
+    "rating": 5,
+    "comment": "Resultado muito bom! Recomendo vivamente.",
+    "date": "2025-04-19T08:02:10.823899",
+    "verified": false
+  },
+  {
+    "id": 162,
+    "name": "Evaristo Monteiro",
+    "rating": 5,
+    "comment": "Muito satisfeito! Trabalho de qualidade.",
+    "date": "2025-08-10T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 163,
+    "name": "Mateus Carrasco",
+    "rating": 5,
+    "comment": "Ficou incrível!",
+    "date": "2025-04-22T08:02:10.823899",
+    "verified": false
+  },
+  {
+    "id": 164,
+    "name": "Wenceslau Celerada",
+    "rating": 5,
+    "comment": "Edição perfeita! Voltaria a contratar.",
+    "date": "2025-10-10T08:02:10.823899",
+    "verified": false
+  },
+  {
+    "id": 165,
+    "name": "Isidro Silva",
+    "rating": 5,
+    "comment": "Trabalho de excelência! Muito satisfeito.",
+    "date": "2024-12-22T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 166,
+    "name": "Abraão Silva",
+    "rating": 5,
+    "comment": "Resultado fantástico!",
+    "date": "2025-10-18T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 167,
+    "name": "Bartolomeu Celedão",
+    "rating": 5,
+    "comment": "Profissional muito competente. Recomendo.",
+    "date": "2025-10-08T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 168,
+    "name": "José Correia",
+    "rating": 5,
+    "comment": "Edição criativa! Muito bom mesmo.",
+    "date": "2025-02-20T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 169,
+    "name": "Lourenço Cavalheiro",
+    "rating": 5,
+    "comment": "Qualidade de primeira! Recomendo.",
+    "date": "2025-02-16T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 170,
+    "name": "Olga Carrasco",
+    "rating": 5,
+    "comment": "Edição perfeita! Voltaria a contratar.",
+    "date": "2025-05-29T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 171,
+    "name": "Eulália Carneiro",
+    "rating": 5,
+    "comment": "Profissional muito competente!",
+    "date": "2025-06-09T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 172,
+    "name": "Óscar Oliveira",
+    "rating": 5,
+    "comment": "Trabalho de excelência! Muito satisfeito.",
+    "date": "2025-08-08T08:02:10.823899",
+    "verified": false
+  },
+  {
+    "id": 173,
+    "name": "Isidro Costa",
+    "rating": 5,
+    "comment": "Qualidade de topo! Muito impressionado.",
+    "date": "2025-05-26T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 174,
+    "name": "Ysidro Catroga",
+    "rating": 5,
+    "comment": "Resultado de qualidade! Muito contente.",
+    "date": "2024-12-26T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 175,
+    "name": "Joséfa Gomes",
+    "rating": 5,
+    "comment": "Edição de topo! Muito bom mesmo.",
+    "date": "2025-04-05T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 176,
+    "name": "Bartolomeu Cabral",
+    "rating": 5,
+    "comment": "Muito profissional! Ficou perfeito.",
+    "date": "2025-11-16T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 177,
+    "name": "Olegário Cardoso",
+    "rating": 5,
+    "comment": "Qualidade garantida! Recomendo vivamente.",
+    "date": "2025-08-18T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 178,
+    "name": "Wenceslau Catroga",
+    "rating": 5,
+    "comment": "Ficou excelente! Muito bom mesmo.",
+    "date": "2025-11-11T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 179,
+    "name": "Wenceslau Castro",
+    "rating": 5,
+    "comment": "Trabalho de qualidade premium!",
+    "date": "2025-09-24T08:02:10.823899",
+    "verified": false
+  },
+  {
+    "id": 180,
+    "name": "Virgílio Mendes",
+    "rating": 5,
+    "comment": "Profissional muito competente! Recomendo.",
+    "date": "2025-04-23T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 181,
+    "name": "Lourenço Carreira",
+    "rating": 5,
+    "comment": "Adorei o resultado! Muito satisfeito.",
+    "date": "2024-12-15T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 182,
+    "name": "Rosário Cardoso",
+    "rating": 5,
+    "comment": "Edição criativa! Muito bom mesmo.",
+    "date": "2025-05-28T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 183,
+    "name": "Eulália Celedão",
+    "rating": 5,
+    "comment": "Trabalho impecável! Muito contente.",
+    "date": "2025-12-01T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 184,
+    "name": "Custódio Ceia",
+    "rating": 5,
+    "comment": "Adorei o resultado! Muito satisfeito.",
+    "date": "2025-01-26T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 185,
+    "name": "Benjamim Alves",
+    "rating": 5,
+    "comment": "Resultado de qualidade! Muito contente.",
+    "date": "2025-01-24T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 186,
+    "name": "Jácome Oliveira",
+    "rating": 5,
+    "comment": "Trabalho impecável! Muito contente.",
+    "date": "2025-10-19T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 187,
+    "name": "Afonso Ceia",
+    "rating": 5,
+    "comment": "Edição criativa!",
+    "date": "2025-07-28T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 188,
+    "name": "Joséfa Castro",
+    "rating": 5,
+    "comment": "Profissional muito competente!",
+    "date": "2025-06-16T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 189,
+    "name": "Perpétua Rocha",
+    "rating": 5,
+    "comment": "Muito bom! Ficou tudo como esperado.",
+    "date": "2024-12-04T08:02:10.823899",
+    "verified": false
+  },
+  {
+    "id": 190,
+    "name": "Lourenço Silva",
+    "rating": 5,
+    "comment": "Resultado fantástico!",
+    "date": "2025-07-30T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 191,
+    "name": "Olga Campos",
+    "rating": 5,
+    "comment": "Ficou incrível!",
+    "date": "2025-10-30T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 192,
+    "name": "Lourenço Oliveira",
+    "rating": 5,
+    "comment": "Profissionalismo ao máximo! Recomendo.",
+    "date": "2025-10-29T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 193,
+    "name": "Filipa Celerada",
+    "rating": 5,
+    "comment": "Edição perfeita! Voltaria a contratar.",
+    "date": "2025-10-15T08:02:10.823899",
+    "verified": false
+  },
+  {
+    "id": 194,
+    "name": "Tiago Brás",
+    "rating": 5,
+    "comment": "Trabalho impecável! Muito contente.",
+    "date": "2025-08-22T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 195,
+    "name": "Cândido Mendes",
+    "rating": 5,
+    "comment": "Edição criativa!",
+    "date": "2025-09-26T08:02:10.823899",
+    "verified": false
+  },
+  {
+    "id": 196,
+    "name": "Vitor Ferreira",
+    "rating": 5,
+    "comment": "Trabalho de excelência!",
+    "date": "2025-08-30T08:02:10.823899",
+    "verified": false
+  },
+  {
+    "id": 197,
+    "name": "Valdemar Costa",
+    "rating": 5,
+    "comment": "Resultado fantástico! Muito grato.",
+    "date": "2025-11-07T08:02:10.823899",
+    "verified": false
+  },
+  {
+    "id": 198,
+    "name": "Baltazar Carrasco",
+    "rating": 5,
+    "comment": "Resultado fantástico!",
+    "date": "2025-01-15T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 199,
+    "name": "Cândido Santos",
+    "rating": 5,
+    "comment": "Trabalho impecável! Muito contente.",
+    "date": "2025-09-06T08:02:10.823899",
+    "verified": false
+  },
+  {
+    "id": 200,
+    "name": "Wenceslau Pereira",
+    "rating": 5,
+    "comment": "Qualidade de topo!",
+    "date": "2024-12-14T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 201,
+    "name": "José Lopes",
+    "rating": 5,
+    "comment": "Resultado fantástico! Muito grato.",
+    "date": "2025-11-29T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 202,
+    "name": "Tiago Barbosa",
+    "rating": 5,
+    "comment": "Edição perfeita! Voltaria a contratar.",
+    "date": "2025-11-08T08:02:10.823899",
+    "verified": false
+  },
+  {
+    "id": 203,
+    "name": "Duarte Santos",
+    "rating": 5,
+    "comment": "Adorei o resultado! Muito satisfeito.",
+    "date": "2025-05-05T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 204,
+    "name": "Olga Castro",
+    "rating": 5,
+    "comment": "Resultado fantástico! Muito grato.",
+    "date": "2025-02-15T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 205,
+    "name": "Afonso Celedão",
+    "rating": 5,
+    "comment": "Ficou perfeito! Entrega rápida e sem problemas.",
+    "date": "2025-03-26T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 206,
+    "name": "Raimundo Martins",
+    "rating": 5,
+    "comment": "Qualidade de topo! Muito impressionado.",
+    "date": "2025-05-22T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 207,
+    "name": "Ana Ceia",
+    "rating": 5,
+    "comment": "Ficou excelente! Muito grato.",
+    "date": "2025-11-06T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 208,
+    "name": "Vitor Celerado",
+    "rating": 5,
+    "comment": "Resultado muito bom! Recomendo vivamente.",
+    "date": "2025-08-22T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 209,
+    "name": "Casimiro Catroga",
+    "rating": 5,
+    "comment": "Trabalho de excelência! Voltaria a contratar.",
+    "date": "2025-05-10T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 210,
+    "name": "José Martins",
+    "rating": 5,
+    "comment": "Profissional muito competente! Recomendo.",
+    "date": "2025-06-17T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 211,
+    "name": "Ofélia Carneiro",
+    "rating": 5,
+    "comment": "Edição de qualidade superior! Muito bom.",
+    "date": "2025-10-30T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 212,
+    "name": "Otília Marques",
+    "rating": 5,
+    "comment": "Muito satisfeito! Trabalho de qualidade.",
+    "date": "2025-03-13T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 213,
+    "name": "Sofia Cavalcanti",
+    "rating": 5,
+    "comment": "Profissionalismo ao máximo!",
+    "date": "2025-02-21T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 214,
+    "name": "Lourenço Barbosa",
+    "rating": 5,
+    "comment": "Trabalho impecável! Muito contente.",
+    "date": "2025-10-31T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 215,
+    "name": "Joséfa Nunes",
+    "rating": 5,
+    "comment": "Ficou incrível! Muito impressionado.",
+    "date": "2025-12-04T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 216,
+    "name": "Matilde Campos",
+    "rating": 5,
+    "comment": "Profissionalismo ao máximo!",
+    "date": "2025-02-21T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 217,
+    "name": "Jácome Vieira",
+    "rating": 5,
+    "comment": "Edição criativa!",
+    "date": "2025-10-16T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 218,
+    "name": "Tiago Nunes",
+    "rating": 5,
+    "comment": "Muito profissional e atencioso. Recomendo vivamente.",
+    "date": "2025-09-22T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 219,
+    "name": "Benedita Carvalho",
+    "rating": 5,
+    "comment": "Muito profissional e atencioso. Recomendo vivamente.",
+    "date": "2024-12-31T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 220,
+    "name": "Madalena Ceia",
+    "rating": 5,
+    "comment": "Trabalho impecável! Muito contente.",
+    "date": "2025-11-28T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 221,
+    "name": "Raimundo Carneiro",
+    "rating": 5,
+    "comment": "Resultado final muito bom!",
+    "date": "2025-10-29T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 222,
+    "name": "Benjamim Cedofeita",
+    "rating": 5,
+    "comment": "Trabalho impecável! Muito contente.",
+    "date": "2025-03-16T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 223,
+    "name": "Cândido Lopes",
+    "rating": 5,
+    "comment": "Profissionalismo e qualidade garantidos!",
+    "date": "2025-06-12T08:02:10.823899",
+    "verified": false
+  },
+  {
+    "id": 224,
+    "name": "Margarida Pinto",
+    "rating": 5,
+    "comment": "Qualidade de primeira! Recomendo.",
+    "date": "2025-05-26T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 225,
+    "name": "Idalina Ceifeira",
+    "rating": 5,
+    "comment": "Resultado muito bom! Recomendo vivamente.",
+    "date": "2025-03-22T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 226,
+    "name": "Perpétua Tavares",
+    "rating": 5,
+    "comment": "Ficou incrível! Muito impressionado.",
+    "date": "2025-02-09T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 227,
+    "name": "Amélia Celerada",
+    "rating": 5,
+    "comment": "Profissional muito competente! Recomendo.",
+    "date": "2025-08-27T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 228,
+    "name": "Madalena Ferreira",
+    "rating": 5,
+    "comment": "Resultado espetacular! Muito impressionado.",
+    "date": "2025-06-14T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 229,
+    "name": "Inácio Pereira",
+    "rating": 5,
+    "comment": "Ficou excelente! Muito bom mesmo.",
+    "date": "2025-09-10T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 230,
+    "name": "Joséfa Barros",
+    "rating": 5,
+    "comment": "Profissionalismo ao máximo!",
+    "date": "2025-04-03T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 231,
+    "name": "Urbano Ferreira",
+    "rating": 5,
+    "comment": "Profissional muito competente! Recomendo.",
+    "date": "2025-06-23T08:02:10.823899",
+    "verified": false
+  },
+  {
+    "id": 232,
+    "name": "Leopoldo Carmo",
+    "rating": 5,
+    "comment": "Trabalho impecável! Muito contente.",
+    "date": "2025-03-03T08:02:10.823899",
+    "verified": false
+  },
+  {
+    "id": 233,
+    "name": "Amélia Silva",
+    "rating": 5,
+    "comment": "Ficou fantástico! Muito satisfeito.",
+    "date": "2025-02-08T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 234,
+    "name": "Mateus Marques",
+    "rating": 5,
+    "comment": "Trabalho de excelência!",
+    "date": "2025-12-04T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 235,
+    "name": "Perpétua Cabral",
+    "rating": 5,
+    "comment": "Excelente programador! Trabalho de qualidade superior.",
+    "date": "2025-04-14T08:02:10.823899",
+    "verified": false
+  },
+  {
+    "id": 236,
+    "name": "Palmira Cavalcanti",
+    "rating": 5,
+    "comment": "Qualidade garantida! Recomendo vivamente.",
+    "date": "2025-02-17T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 237,
+    "name": "Isidro Carrasco",
+    "rating": 5,
+    "comment": "Edição criativa! Muito bom mesmo.",
+    "date": "2025-11-17T08:02:10.823899",
+    "verified": false
+  },
+  {
+    "id": 238,
+    "name": "José Carvalho",
+    "rating": 5,
+    "comment": "Resultado muito bom! Recomendo vivamente.",
+    "date": "2025-07-07T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 239,
+    "name": "Hermínia Barbosa",
+    "rating": 5,
+    "comment": "Trabalho impecável! Muito contente.",
+    "date": "2025-11-16T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 240,
+    "name": "Lourenço Cavalcanti",
+    "rating": 5,
+    "comment": "Ficou incrível!",
+    "date": "2025-11-17T08:02:10.823899",
+    "verified": false
+  },
+  {
+    "id": 241,
+    "name": "Virgílio Celerado",
+    "rating": 5,
+    "comment": "Muito bom! Ficou tudo como esperado.",
+    "date": "2025-06-08T08:02:10.823899",
+    "verified": false
+  },
+  {
+    "id": 242,
+    "name": "Palmira Gomes",
+    "rating": 5,
+    "comment": "Trabalho impecável!",
+    "date": "2025-03-21T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 243,
+    "name": "Rui Lopes",
+    "rating": 5,
+    "comment": "Edição de topo! Muito bom mesmo.",
+    "date": "2025-05-21T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 244,
+    "name": "Armindo Celemin",
+    "rating": 5,
+    "comment": "Excelente programador! Trabalho de qualidade superior.",
+    "date": "2024-12-28T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 245,
+    "name": "Cristina Marques",
+    "rating": 5,
+    "comment": "Resultado fantástico! Muito grato.",
+    "date": "2025-09-03T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 246,
+    "name": "Madalena Carrasco",
+    "rating": 5,
+    "comment": "Muito satisfeito! Trabalho de qualidade.",
+    "date": "2025-03-04T08:02:10.823899",
+    "verified": false
+  },
+  {
+    "id": 247,
+    "name": "Zacarias Marques",
+    "rating": 5,
+    "comment": "Muito satisfeito! Trabalho de qualidade.",
+    "date": "2025-02-09T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 248,
+    "name": "Ana Celerado",
+    "rating": 5,
+    "comment": "Ficou excelente! Muito bom mesmo.",
+    "date": "2025-08-03T08:02:10.823899",
+    "verified": false
+  },
+  {
+    "id": 249,
+    "name": "Matilde Barbosa",
+    "rating": 5,
+    "comment": "Ficou excelente! Muito bom mesmo.",
+    "date": "2025-06-30T08:02:10.823899",
+    "verified": true
+  },
+  {
+    "id": 250,
+    "name": "Edite Martins",
+    "rating": 5,
+    "comment": "Edição perfeita! Voltaria a contratar.",
+    "date": "2025-09-02T08:02:10.823899",
+    "verified": true
+  }
+]
